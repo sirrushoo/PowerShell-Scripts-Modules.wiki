@@ -1,0 +1,3 @@
+Welcome to the PowerShell-Scripts-Modules wiki!
+
+These are scripts which I have come across and a couple which I had created myself. I have personally looked over all of these scripts, but always remember to check source code before running anything on your system, the best security software will do nothing if the user disables it then proceeds to run something which they have not verified for themselves.
